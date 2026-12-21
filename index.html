@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maylo IA — Empleado Digital 24/7 para tu WhatsApp Business</title>
+  <meta name="description" content="Atiende clientes 24/7 en tu mismo WhatsApp Business con Maylo IA: escucha notas de voz, lee fotos, consulta tu catálogo en Drive, verifica transferencias y agenda citas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="maylo-ia.css?v=1.1" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#inicio" class="brand">
+        <img src="assets/maylo-logo.png" alt="Maylo IA" class="brand-mark" />
+        <div class="brand-copy">
+          <strong>MAYLO IA</strong>
+          <span>Empleado Digital 24/7</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="appNavMenu" aria-label="Menú principal">
+        <a href="#plataforma" class="nav-link">Qué hace</a>
+        <a href="#soluciones" class="nav-link">Funciones</a>
+        <a href="#perfiles" class="nav-link">Negocios</a>
+        <a href="#planes" class="nav-link">Planes</a>
+        <div class="nav-actions">
+          <a href="https://maylo.logyxco.com/demo/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-earth btn-sm">
+            Demo de 24 horas &#8599;
+          </a>
+          <a href="#contacto" class="btn btn-terracotta btn-sm">
+            Solicitar demo
+          </a>
+        </div>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="appMenuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HÉROE PRINCIPAL — MISMA ESTRUCTURA DE URBAN EN PALETA MAYLO IA -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg-photo" aria-hidden="true"></div>
+      <div class="hero-curve-layer" aria-hidden="true">
+        <svg class="hero-curve-svg" viewBox="0 0 1440 620" preserveAspectRatio="none">
+          <path d="M0,0 L760,0 C645,220 845,420 705,620 L0,620 Z" fill="#06122c" />
+          <path d="M746,0 C631,220 831,420 691,620 L714,620 C854,420 654,220 769,0 Z" fill="rgba(0,210,255,0.62)" />
+          <path d="M0,582 C360,618 1060,552 1440,596 L1440,620 L0,620 Z" fill="#F4F8FF" />
+        </svg>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            En tu mismo WhatsApp Business
+          </div>
+
+          <h1>
+            Tus ventas y atención al cliente, <span class="accent-warm">activas 24/7.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            <strong>Maylo IA</strong> atiende notas de voz, revisa fotos y comprobantes, cotiza con tu catálogo en Drive y agenda citas sin dejar clientes en visto — sin perder tu app ni tus estados.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="https://maylo.logyxco.com/demo/" target="_blank" rel="noopener noreferrer" class="btn btn-terracotta btn-lg">
+              Solicitar demo de 24 horas &#8599;
+            </a>
+            <a href="#planes" class="btn btn-outline-light btn-lg">
+              Ver planes y precios
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <span>2 meses de adecuación incluidos</span>
+            <span>Sin cláusula de permanencia</span>
+            <span>3 integraciones incluidas</span>
+          </div>
+        </div>
+
+        <div class="hero-mockup-wrap" aria-label="Simulación visual de Maylo IA atendiendo en WhatsApp Business">
+          <div class="laptop">
+            <div class="laptop-lid">
+              <div class="laptop-screen" style="cursor:default;">
+                <div class="wa-mockup-screen">
+                  <div class="wa-mockup-top">
+                    <img src="assets/maylo.png" alt="Maylo IA" />
+                    <div>
+                      <strong>Maylo IA · Tu Negocio</strong>
+                      <span>En línea • Responde en segundos 24/7</span>
+                    </div>
+                  </div>
+                  <div class="wa-mockup-body">
+                    <div class="wa-bub out">Hola, ¿tienen los tenis negros talla 40? Te mando el comprobante de pago 👇<small>11:42 p. m.</small></div>
+                    <div class="wa-bub in">¡Claro! ✅ Sí hay 3 pares disponibles en talla 40 ($185.000). Revisé tu transferencia contra el aviso real del banco y el pago quedó <strong>confirmado</strong>.<small>11:42 p. m.</small></div>
+                    <div class="wa-bub out">Perfecto, ¿me los envían mañana en la mañana?<small>11:43 p. m.</small></div>
+                    <div class="wa-bub in">¡Agendado! 🚚 Despacho confirmado para mañana 9:00 a. m. Te envié el comprobante y nuestro equipo ya recibió la alerta.<small>11:43 p. m.</small></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="laptop-base"></div>
+          </div>
+
+          <div class="floating-chip">
+            <div class="floating-chip-icon">✓</div>
+            <div>
+              <strong>Atención humana cuando quieras</strong>
+              <small>Todo tu equipo ve los chats y toma el control</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FRANJA DE RESUMEN COMERCIAL -->
+    <section class="metrics-strip">
+      <div class="container metrics-grid">
+        <div class="metric-item">
+          <strong>24 / 7</strong>
+          <span>Noches, domingos y festivos sin pausas</span>
+        </div>
+        <div class="metric-item">
+          <strong>3 en 1</strong>
+          <span>Integraciones incluidas sin costo extra</span>
+        </div>
+        <div class="metric-item">
+          <strong>2 Meses</strong>
+          <span>De adecuación incluidos en la instalación</span>
+        </div>
+        <div class="metric-item">
+          <strong>0 Ataduras</strong>
+          <span>Sin cláusula de permanencia ni multas</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 1: VALOR PRINCIPAL (3 TARJETAS) -->
+    <section class="section section-sand" id="plataforma">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Cierra más ventas sin estar pegado al celular</span>
+          <h2>Convierte cada mensaje en una atención rápida, clara y segura</h2>
+          <p>
+            Respaldado por Conectando IA y desarrollado por LOGYX Studio. Maylo atiende decenas de personas al tiempo con lenguaje natural, mientras tú controlas todo desde un panel simple.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card-warm">
+            <div class="card-warm-head">
+              <div class="icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/></svg>
+              </div>
+              <h3>Entiende voz y fotos</h3>
+            </div>
+            <div class="shot-frame" style="cursor:default;">
+              <div class="shot-chrome"><span class="shot-dots"><span></span><span></span><span></span></span><span class="shot-label">WhatsApp en vivo</span></div>
+              <div class="mini-card-scene">
+                <span class="mini-pill-cy">🎙 Nota de voz · 0:14</span>
+                <div class="mini-row"><span>“Quiero 2 cajas y envío a Bello”</span><strong style="color:#25d366;">✓</strong></div>
+                <span class="mini-pill-vi">📷 Foto de referencia recibida</span>
+                <div class="mini-row"><span>Cotización lista en segundos</span><strong style="color:#38e8ff;">$148.000</strong></div>
+              </div>
+            </div>
+            <p class="shot-caption">Lenguaje natural sin menús robóticos</p>
+            <p>Responde audios, imágenes de productos y preguntas frecuentes como un asesor real, sin hacer que tus clientes marquen 1 o 2.</p>
+          </article>
+
+          <article class="card-warm">
+            <div class="card-warm-head">
+              <div class="icon-box olive">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3>Frena comprobantes falsos</h3>
+            </div>
+            <div class="shot-frame" style="cursor:default;">
+              <div class="shot-chrome"><span class="shot-dots"><span></span><span></span><span></span></span><span class="shot-label">Verificación bancaria</span></div>
+              <div class="mini-card-scene">
+                <span class="mini-pill-ok">✓ Transferencia validada</span>
+                <div class="mini-row"><span>Comprobante del cliente</span><span>$185.000</span></div>
+                <div class="mini-row"><span>Aviso real del banco</span><strong style="color:#86efac;">COINCIDE</strong></div>
+                <div class="mini-row"><span>Estado del pedido</span><strong style="color:#38e8ff;">Listo para envío</strong></div>
+              </div>
+            </div>
+            <p class="shot-caption">Contraste real antes de despachar</p>
+            <p>Cruza la foto del comprobante que envía el cliente con el aviso real de tu banco antes de dar por pagado un pedido.</p>
+          </article>
+
+          <article class="card-warm">
+            <div class="card-warm-head">
+              <div class="icon-box earth">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              </div>
+              <h3>Mismo número y control total</h3>
+            </div>
+            <div class="shot-frame" style="cursor:default;">
+              <div class="shot-chrome"><span class="shot-dots"><span></span><span></span><span></span></span><span class="shot-label">Panel multiagente</span></div>
+              <div class="mini-card-scene">
+                <span class="mini-pill-cy">📱 Tu mismo WhatsApp Business</span>
+                <div class="mini-row"><span>Estados y contactos</span><strong style="color:#86efac;">Conservados</strong></div>
+                <div class="mini-row"><span>Historial sincronizado</span><span>Hasta 6 meses</span></div>
+                <div class="mini-row"><span>Intervención humana</span><strong style="color:#d8b4fe;">En 1 clic</strong></div>
+              </div>
+            </div>
+            <p class="shot-caption">Tú decides cuándo tomar el chat</p>
+            <p>Sigues usando tu celular como siempre, ves todas las conversaciones en un panel y tomas cualquier chat cuando lo necesites.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: 6 FUNCIONES CLAVE -->
+    <section class="section section-white" id="soluciones">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Todo incluido en cada plan</span>
+          <h2>Seis herramientas pensadas para vender y organizar mejor</h2>
+          <p>Elige tus 3 integraciones favoritas entre pagos, catálogo en Drive, agenda de citas y medición de anuncios — además recibes informe mensual y blindaje legal.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card-warm">
+            <div class="card-warm-head">
+              <div class="icon-box earth"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+              <h3>Catálogo en Google Drive</h3>
+            </div>
+            <div class="shot-frame" style="cursor:default;">
+              <div class="shot-chrome"><span class="shot-dots"><span></span><span></span><span></span></span><span class="shot-label">Fotos por referencia</span></div>
+              <div class="mini-card-scene">
+                <span class="mini-pill-cy">📁 Carpeta Drive conectada</span>
+                <div class="mini-row"><span>Ref. Chaquetas · Talla M</span><strong style="color:#38e8ff;">3 fotos</strong></div>
+                <div class="mini-row"><span>Ref. Calzado · Color negro</span><strong style="color:#38e8ff;">4 fotos</strong></div>
+                <div class="mini-row"><span>Envío automático al chat</span><strong style="color:#86efac;">Listo</strong></div>
+              </div>
+            </div>
+            <p>Busca fotos por categoría, referencia o talla y las envía directo en la conversación para que el cliente elija más rápido.</p>
+            <span class="feature-tag">Integración elegible</span>
+          </article>
+
+          <article class="card-warm featured">
+            <div class="card-warm-head">
+              <div class="icon-box"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg></div>
+              <h3>Agenda inteligente de citas</h3>
+            </div>
+            <div class="shot-frame" style="cursor:default;">
+              <div class="shot-chrome"><span class="shot-dots"><span></span><span></span><span></span></span><span class="shot-label">Citas sin cruces</span></div>
+              <div class="mini-card-scene">
+                <span class="mini-pill-ok">📅 Horarios libres reales</span>
+                <div class="mini-row"><span>Mar 10:00 a. m. · Valoración</span><strong style="color:#86efac;">Libre</strong></div>
+                <div class="mini-row"><span>Mar 2:30 p. m. · Cita control</span><strong style="color:#fca5a5;">Ocupado</strong></div>
+                <div class="mini-row"><span>Recordatorio automático</span><strong style="color:#38e8ff;">Activo</strong></div>
+              </div>
+            </div>
+            <p>Muestra tus horarios disponibles en botones y envía recordatorios automáticos para reducir inasistencias.</p>
+            <span class="feature-tag">Función estrella</span>
+          </article>
+
+          <article class="card-warm">
+            <div class="card-warm-head">
+              <div class="icon-box olive"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M18 9l-5 5-2-2-4 4"/></svg></div>
+              <h3>Medición de anuncios Meta</h3>
+            </div>
+            <div class="shot-frame" style="cursor:default;">
+              <div class="shot-chrome"><span class="shot-dots"><span></span><span></span><span></span></span><span class="shot-label">Facebook e Instagram</span></div>
+              <div class="mini-card-scene">
+                <span class="mini-pill-vi">📊 Señal real de compra</span>
+                <div class="mini-row"><span>Clic en anuncio</span><span>124 chats</span></div>
+                <div class="mini-row"><span>Ventas cerradas reales</span><strong style="color:#86efac;">Reportadas</strong></div>
+                <div class="mini-row"><span>Mejora tu pauta</span><strong style="color:#d8b4fe;">Menos curiosos</strong></div>
+              </div>
+            </div>
+            <p>Le informa a Facebook e Instagram cuáles conversaciones terminaron en venta real para optimizar tu presupuesto de anuncios.</p>
+            <span class="feature-tag">Más retorno</span>
+          </article>
+
+          <article class="card-warm">
+            <div class="card-warm-head">
+              <div class="icon-box earth"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg></div>
+              <h3>Informe mensual escrito</h3>
+            </div>
+            <div class="shot-frame" style="cursor:default;">
+              <div class="shot-chrome"><span class="shot-dots"><span></span><span></span><span></span></span><span class="shot-label">Análisis experto</span></div>
+              <div class="mini-card-scene">
+                <span class="mini-pill-cy">📝 Revisión de chats reales</span>
+                <div class="mini-row"><span>Dudas más repetidas</span><strong style="color:#38e8ff;">Detectadas</strong></div>
+                <div class="mini-row"><span>Objeciones que frenan venta</span><strong style="color:#fde68a;">Listadas</strong></div>
+                <div class="mini-row"><span>Plan de mejora mensual</span><strong style="color:#86efac;">Incluido</strong></div>
+              </div>
+            </div>
+            <p>Un especialista de mercadeo analiza tus conversaciones reales y te entrega recomendaciones claras cada mes.</p>
+            <span class="feature-tag">Incluido sin costo</span>
+          </article>
+
+          <article class="card-warm">
+            <div class="card-warm-head">
+              <div class="icon-box"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+              <h3>Blindaje legal a la medida</h3>
+            </div>
+            <div class="shot-frame" style="cursor:default;">
+              <div class="shot-chrome"><span class="shot-dots"><span></span><span></span><span></span></span><span class="shot-label">Respaldo legal</span></div>
+              <div class="mini-card-scene">
+                <span class="mini-pill-ok">⚖ Redactado por abogado</span>
+                <div class="mini-row"><span>Política de datos personales</span><strong style="color:#86efac;">A medida</strong></div>
+                <div class="mini-row"><span>Términos y condiciones</span><strong style="color:#86efac;">A medida</strong></div>
+                <div class="mini-row"><span>Publicado sin necesitar web</span><strong style="color:#38e8ff;">Listo</strong></div>
+              </div>
+            </div>
+            <p>Incluye redacción personalizada de tus políticas de datos y términos, publicados dentro de Maylo sin pagar sitio web aparte.</p>
+            <span class="feature-tag">Incluido sin costo</span>
+          </article>
+
+          <article class="card-warm">
+            <div class="card-warm-head">
+              <div class="icon-box olive"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+              <h3>Panel para todo tu equipo</h3>
+            </div>
+            <div class="shot-frame" style="cursor:default;">
+              <div class="shot-chrome"><span class="shot-dots"><span></span><span></span><span></span></span><span class="shot-label">Maylo Chat</span></div>
+              <div class="mini-card-scene">
+                <span class="mini-pill-cy">👥 Sin límite de usuarios</span>
+                <div class="mini-row"><span>Alertas al celular</span><strong style="color:#86efac;">En vivo</strong></div>
+                <div class="mini-row"><span>Asignación por asesor</span><strong style="color:#38e8ff;">Ordenada</strong></div>
+                <div class="mini-row"><span>Escalable a IA cuando quieras</span><strong style="color:#d8b4fe;">Abonable</strong></div>
+              </div>
+            </div>
+            <p>Tu equipo trabaja ordenado en una misma bandeja, con alertas de lo importante y opción de empezar solo con Maylo Chat.</p>
+            <span class="feature-tag">Trabajo en equipo</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: INTERACTIVA POR TIPO DE NEGOCIO -->
+    <section class="section section-sand-alt" id="perfiles">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Adaptado a tu operación</span>
+          <h2>Así trabaja Maylo IA en distintos tipos de negocio</h2>
+          <p>Elige tu sector para ver cómo te ayuda desde el primer mensaje hasta el cierre o la cita.</p>
+        </div>
+
+        <div class="role-tabs" role="tablist" aria-label="Sectores de Maylo IA">
+          <button type="button" class="role-tab active" data-role="tiendas">Tiendas y comercio</button>
+          <button type="button" class="role-tab" data-role="salud">Clínicas y citas</button>
+          <button type="button" class="role-tab" data-role="servicios">Servicios y repuestos</button>
+          <button type="button" class="role-tab" data-role="chat">Solo Maylo Chat</button>
+        </div>
+
+        <div class="role-showcase">
+          <div>
+            <span class="role-pill" id="rolePill">Comercio activo</span>
+            <h3 id="roleTitle">Tiendas y comercio</h3>
+            <p id="roleDesc">Muestra fotos de tu inventario desde Drive, responde precios por talla o referencia y verifica transferencias antes de despachar.</p>
+            <ul class="role-list" id="roleList">
+              <li>Responde a cualquier hora sin dejar pedidos pendientes en la noche.</li>
+              <li>Envía fotos reales de tus productos organizadas por categoría.</li>
+              <li>Contrasta el comprobante con el aviso real del banco.</li>
+              <li>Reporta ventas a tus anuncios para atraer compradores reales.</li>
+            </ul>
+            <a href="https://maylo.logyxco.com/demo/" target="_blank" rel="noopener noreferrer" class="btn btn-terracotta">
+              Probar demo de 24 horas &#8599;
+            </a>
+          </div>
+          <div class="role-visual-box">
+            <div class="shot-frame" style="height:280px;cursor:default;">
+              <div class="shot-chrome"><span class="shot-dots"><span></span><span></span><span></span></span><span class="shot-label" id="roleShotLabel">Ejemplo · Tiendas</span></div>
+              <div class="wa-mockup-screen">
+                <div class="wa-mockup-body" id="roleChatPreview">
+                  <div class="wa-bub out">¿Tienen chaqueta beige talla M y cuánto vale el envío?<small>9:14 p. m.</small></div>
+                  <div class="wa-bub in">¡Sí! Te envío 2 fotos de la referencia 👇 Vale $160.000 + $12.000 envío. ¿Te la aparto?<small>9:14 p. m.</small></div>
+                  <div class="wa-bub out">Sí, ya transfiero.<small>9:16 p. m.</small></div>
+                  <div class="wa-bub in">Pago verificado ✅ Tu despacho sale mañana temprano.<small>9:17 p. m.</small></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: PLANES OFICIALES (COP) -->
+    <section class="section section-sand" id="planes">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Tarifas claras sin permanencia</span>
+          <h2>Planes mensuales desde el mes 3 (COP, sin IVA)</h2>
+          <p>
+            Instalación oficial de <strong>Maylo con IA: $2.000.000 COP</strong> dividida en dos pagos ($1.000.000 al firmar y $1.000.000 en la entrega). Incluye <strong>2 meses de adecuación</strong> desde la entrega oficial (Mes 1: $0 · Mes 2: $0 hasta 3.000 respuestas).
+          </p>
+        </div>
+
+        <div class="plans-grid">
+          <div class="plan-card">
+            <span class="feature-tag">Plan Esencial</span>
+            <strong class="price">$280.000<span style="font-size:0.85rem;font-weight:600;color:#4d607f;">/mes</span></strong>
+            <small>3.000 respuestas al mes (~500 chats)</small>
+            <small>Excedente: $93 por respuesta</small>
+          </div>
+          <div class="plan-card popular">
+            <span class="feature-tag" style="background:#1e7bff;color:#fff;">Plan Impulso</span>
+            <strong class="price">$390.000<span style="font-size:0.85rem;font-weight:600;color:#4d607f;">/mes</span></strong>
+            <small>6.000 respuestas al mes (~1.000 chats)</small>
+            <small>Excedente: $65 por respuesta</small>
+          </div>
+          <div class="plan-card">
+            <span class="feature-tag">Plan Crecimiento</span>
+            <strong class="price">$525.000<span style="font-size:0.85rem;font-weight:600;color:#4d607f;">/mes</span></strong>
+            <small>10.000 respuestas al mes (~1.600 chats)</small>
+            <small>Excedente: $53 por respuesta</small>
+          </div>
+          <div class="plan-card">
+            <span class="feature-tag">Plan Pro</span>
+            <strong class="price">$980.000<span style="font-size:0.85rem;font-weight:600;color:#4d607f;">/mes</span></strong>
+            <small>25.000 respuestas al mes (~4.000 chats)</small>
+            <small>Excedente: $39 por respuesta</small>
+          </div>
+        </div>
+        <p style="text-align:center;color:#4d607f;font-size:0.88rem;margin-top:20px;">
+          ¿Solo necesitas bandeja humana para tu equipo sin IA? <strong>Maylo Chat:</strong> $600.000 COP de instalación (primer mes incluido) + $119.000 COP/mes desde el mes 2, sin límite de usuarios. Si subes a Maylo IA dentro de 12 meses, se te reconocen los $600.000.
+        </p>
+      </div>
+    </section>
+
+    <!-- BANNER DEMO 24H -->
+    <section class="section section-white" id="demo">
+      <div class="container">
+        <div class="demo-banner">
+          <div>
+            <h2>Pruébalo en tu operación con la demo de 24 horas</h2>
+            <p>Descubre en vivo cómo responde audios, fotos y preguntas frecuentes, o conversa ahora mismo con Maylo en la esquina inferior derecha para simular tu negocio.</p>
+            <div class="demo-banner-actions">
+              <a href="https://maylo.logyxco.com/demo/" target="_blank" rel="noopener noreferrer" class="btn btn-terracotta btn-lg">
+                Solicitar demo de 24 horas &#8599;
+              </a>
+              <a href="https://androitecni-cmd.github.io/conectando-ia/ecosistema.html?app=maylo-ia#descargas-ecosistema" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+                Ver en Ecosistema IA
+              </a>
+            </div>
+          </div>
+          <div class="demo-visual-pair" style="padding-right:0;padding-bottom:0;">
+            <div style="display:flex;align-items:center;justify-content:center;padding:12px;">
+              <img src="assets/maylo.png" alt="Maylo IA" style="max-height:240px;width:auto;filter:drop-shadow(0 20px 40px rgba(0,210,255,0.35));" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section section-sand" id="contacto">
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-aside">
+            <div>
+              <span class="hero-badge" style="margin-bottom:10px;">Atención directa</span>
+              <h2>Activa Maylo IA en tu negocio sin frenar tu operación</h2>
+              <p>Déjanos tus datos y nuestro equipo te guía en el plan exacto según tus conversaciones diarias y las integraciones que más necesitas.</p>
+            </div>
+            <div class="pricing-pill-card">
+              <div class="pricing-pill-row">
+                <small>Instalación Maylo con IA</small>
+                <strong>$2.000.000 COP</strong>
+                <span>$1.000.000 al firmar y $1.000.000 al entregar</span>
+              </div>
+              <div class="pricing-divider"></div>
+              <div class="pricing-pill-row">
+                <small>Adecuación y mensualidad</small>
+                <strong>2 meses incluidos</strong>
+                <span>Desde el mes 3: planes desde $280.000/mes</span>
+              </div>
+            </div>
+            <div class="contact-aside-points">
+              <div><strong>Sin ataduras:</strong> cero cláusulas de permanencia.</div>
+              <div><strong>Respaldo:</strong> LOGYX Studio + ecosistema Conectando IA.</div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="mayloLeadForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="mNombre">Tu nombre *</label>
+                <input type="text" id="mNombre" placeholder="Ej. Laura Gómez" required />
+              </div>
+              <div class="field">
+                <label for="mWhatsapp">Tu WhatsApp *</label>
+                <input type="tel" id="mWhatsapp" placeholder="Ej. 300 000 0000" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="mNegocio">Nombre de tu negocio *</label>
+                <input type="text" id="mNegocio" placeholder="Ej. Tienda Aurora" required />
+              </div>
+              <div class="field">
+                <label for="mChats">Chats aproximados al día</label>
+                <select id="mChats">
+                  <option value="Menos de 20 chats/día">Menos de 20 chats/día</option>
+                  <option value="20 a 40 chats/día" selected>20 a 40 chats/día</option>
+                  <option value="40 a 80 chats/día">40 a 80 chats/día</option>
+                  <option value="Más de 80 chats/día">Más de 80 chats/día</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="mObjetivo">¿Qué quieres mejorar primero?</label>
+              <textarea id="mObjetivo" rows="3" placeholder="Ej. Responder noches y fines de semana, validar pagos, agendar citas o mostrar catálogo..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-terracotta btn-lg">Solicitar asesoría y demo</button>
+            <p class="form-status" id="mayloFormStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/maylo-logo.png" alt="Maylo IA" />
+        <div>
+          <strong>MAYLO IA — Empleado Digital 24/7</strong>
+          <small>&copy; <span id="appYear"></span> LOGYX Studio &bull; Distribuido por Conectando IA</small>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://maylo.logyxco.com/demo/" target="_blank" rel="noopener noreferrer">Demo 24 horas</a>
+        <a href="https://androitecni-cmd.github.io/conectando-ia/ecosistema.html?app=maylo-ia#descargas-ecosistema" target="_blank" rel="noopener noreferrer">Ver en Ecosistema IA</a>
+        <a href="https://androitecni-cmd.github.io/conectando-ia/" target="_blank" rel="noopener noreferrer">Conectando IA</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CÁPSULA OFICIAL MAYLO IA -->
+  <div class="maylo-widget" id="mayloWidget">
+    <div class="maylo-panel" id="mayloPanel" aria-hidden="true">
+      <div class="maylo-panel-header">
+        <div class="wa-avatar wa-avatar-img"><img src="assets/maylo.png" alt="Maylo IA" /></div>
+        <div class="wa-title"><strong>Maylo &bull; Conectando IA</strong><span id="mayloWidgetStatus">En línea &bull; Atención 24/7</span></div>
+        <button type="button" class="maylo-close" id="mayloCloseBtn" aria-label="Cerrar chat de Maylo">&times;</button>
+      </div>
+      <div class="maylo-panel-body" id="mayloWidgetBody" aria-live="polite"></div>
+      <div class="maylo-quick-prompts" id="mayloQuickPrompts">
+        <button type="button" class="chip-btn" data-scenario="como_funciona">¿Cómo trabaja en mi WhatsApp?</button>
+        <button type="button" class="chip-btn" data-scenario="planes_precios">Planes y 2 meses de adecuación</button>
+        <button type="button" class="chip-btn" data-scenario="integraciones">Integraciones incluidas</button>
+        <button type="button" class="chip-btn" data-scenario="demo_24h">Demo de 24 horas</button>
+      </div>
+      <form class="maylo-input-bar" id="mayloChatForm" autocomplete="off">
+        <input type="text" id="mayloChatInput" class="maylo-chat-input" placeholder="Pregúntale a Maylo sobre tu negocio..." aria-label="Pregúntale a Maylo" />
+        <button type="submit" class="maylo-send-btn" aria-label="Enviar mensaje">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </button>
+      </form>
+      <div class="maylo-panel-footer">
+        <a href="#contacto" class="btn-wa-direct" id="mayloGoContact">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span>Agendar llamada o dejar mis datos</span>
+        </a>
+      </div>
+    </div>
+    <button type="button" class="maylo-fab" id="mayloFab" aria-expanded="false" aria-controls="mayloPanel">
+      <span class="maylo-fab-dot" aria-hidden="true"></span>
+      <span class="maylo-fab-avatar maylo-fab-avatar-img"><img src="assets/maylo.png" alt="Maylo IA" /></span>
+      <span class="maylo-fab-label"><strong>Maylo IA</strong><small>Chatea 24/7</small></span>
+    </button>
+  </div>
+
+  <script src="maylo-ia-chat.js?v=1.0"></script>
+  <script>
+    (function () {
+      const y = document.getElementById("appYear");
+      if (y) y.textContent = String(new Date().getFullYear());
+      const toggle = document.getElementById("appMenuToggle");
+      const menu = document.getElementById("appNavMenu");
+      if (toggle && menu) {
+        toggle.addEventListener("click", () => {
+          const open = menu.classList.toggle("open");
+          toggle.setAttribute("aria-expanded", String(open));
+        });
+        menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => { menu.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); }));
+      }
+      const SECTORS = {
+        tiendas: {
+          pill: "Comercio activo", title: "Tiendas y comercio",
+          desc: "Muestra fotos de tu inventario desde Drive, responde precios por talla o referencia y verifica transferencias antes de despachar.",
+          items: ["Responde a cualquier hora sin dejar pedidos pendientes en la noche.", "Envía fotos reales de tus productos organizadas por categoría.", "Contrasta el comprobante con el aviso real del banco.", "Reporta ventas a tus anuncios para atraer compradores reales."],
+          label: "Ejemplo · Tiendas",
+          chat: '<div class="wa-bub out">¿Tienen chaqueta beige talla M y cuánto vale el envío?<small>9:14 p. m.</small></div><div class="wa-bub in">¡Sí! Te envío 2 fotos de la referencia 👇 Vale $160.000 + $12.000 envío. ¿Te la aparto?<small>9:14 p. m.</small></div><div class="wa-bub out">Sí, ya transfiero.<small>9:16 p. m.</small></div><div class="wa-bub in">Pago verificado ✅ Tu despacho sale mañana temprano.<small>9:17 p. m.</small></div>'
+        },
+        salud: {
+          pill: "Agenda llena", title: "Clínicas y citas",
+          desc: "Atiende consultas de servicios, muestra horarios libres en botones y confirma cada cita con recordatorios automáticos.",
+          items: ["Agenda en horarios disponibles reales sin cruces.", "Envía recordatorios para reducir citas perdidas.", "Responde preguntas de ubicación, horarios y requisitos.", "Pasa al equipo humano cuando el paciente necesita atención especial."],
+          label: "Ejemplo · Salud y Citas",
+          chat: '<div class="wa-bub out">Hola, necesito cita de valoración odontológica.<small>7:20 p. m.</small></div><div class="wa-bub in">¡Claro! Tengo estos espacios libres mañana: <strong>10:00 a. m.</strong> o <strong>3:30 p. m.</strong> ¿Cuál te sirve?<small>7:20 p. m.</small></div><div class="wa-bub out">A las 3:30 por favor.<small>7:21 p. m.</small></div><div class="wa-bub in">¡Confirmada! Te recordaremos antes de tu cita. ✅<small>7:21 p. m.</small></div>'
+        },
+        servicios: {
+          pill: "Cotización ágil", title: "Servicios y repuestos",
+          desc: "Escucha notas de voz largas, entiende fotos de piezas o necesidades y entrega información clara al instante.",
+          items: ["Interpreta audios y fotografías enviadas por tus clientes.", "Clasifica la solicitud y avisa a tu equipo cuando está lista.", "Atiende decenas de conversaciones al tiempo en horas pico.", "Guarda el historial en un solo lugar para seguimiento."],
+          label: "Ejemplo · Servicios",
+          chat: '<div class="wa-bub out">🎙 Nota de voz: “Te mando foto de este filtro, ¿lo manejan?”<small>8:05 a. m.</small></div><div class="wa-bub in">¡Sí lo manejamos! Revisé la foto y tenemos disponible original y homologado. ¿Te paso ambos precios?<small>8:05 a. m.</small></div><div class="wa-bub out">Sí, por favor.<small>8:06 a. m.</small></div><div class="wa-bub in">Original $85.000 · Homologado $52.000. ¿Cuál deseas separar?<small>8:06 a. m.</small></div>'
+        },
+        chat: {
+          pill: "Bandeja ordenada", title: "Solo Maylo Chat",
+          desc: "Ideal si hoy solo quieres que todo tu equipo atienda ordenado desde un mismo número de WhatsApp Business, sin límite de usuarios.",
+          items: ["Instalación $600.000 COP (primer mes incluido).", "Mensualidad $119.000 COP desde el mes 2.", "Sin límite de usuarios para tu dueño y asesores.", "Si subes a Maylo IA dentro de 12 meses se te reconocen los $600.000."],
+          label: "Ejemplo · Equipo",
+          chat: '<div class="wa-bub in"><strong>Asesor 1:</strong> Ya envié cotización al cliente.<small>10:12 a. m.</small></div><div class="wa-bub out">Cliente respondió: “Listo, confirmo pedido”.<small>10:15 a. m.</small></div><div class="wa-bub in"><strong>Asesor 2:</strong> Pedido asignado a despacho ✅<small>10:16 a. m.</small></div>'
+        }
+      };
+      const tabs = Array.from(document.querySelectorAll(".role-tab"));
+      tabs.forEach((btn) => btn.addEventListener("click", () => {
+        const d = SECTORS[btn.dataset.role];
+        if (!d) return;
+        tabs.forEach((t) => t.classList.toggle("active", t === btn));
+        document.getElementById("rolePill").textContent = d.pill;
+        document.getElementById("roleTitle").textContent = d.title;
+        document.getElementById("roleDesc").textContent = d.desc;
+        document.getElementById("roleList").innerHTML = d.items.map((x) => "<li>" + x + "</li>").join("");
+        document.getElementById("roleShotLabel").textContent = d.label;
+        document.getElementById("roleChatPreview").innerHTML = d.chat;
+      }));
+
+      const form = document.getElementById("mayloLeadForm");
+      const statusEl = document.getElementById("mayloFormStatus");
+      if (form && statusEl) {
+        form.addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const nombre = document.getElementById("mNombre").value.trim();
+          const whatsapp = document.getElementById("mWhatsapp").value.trim();
+          const negocio = document.getElementById("mNegocio").value.trim();
+          const chats = document.getElementById("mChats").value;
+          const objetivo = document.getElementById("mObjetivo").value.trim();
+          if (!nombre || !whatsapp || !negocio) {
+            statusEl.className = "form-status err";
+            statusEl.textContent = "Por favor completa tu nombre, tu WhatsApp y el nombre de tu negocio.";
+            return;
+          }
+          statusEl.className = "form-status";
+          statusEl.textContent = "Enviando tu solicitud...";
+          const res = await window.guardarLeadMayloIA({
+            origen: "Formulario Landing Maylo IA",
+            representante: nombre,
+            empresa: negocio + " (" + chats + ")",
+            whatsapp, telefono: whatsapp,
+            resumen: objetivo || "Solicita asesoría y demo de Maylo IA 24/7"
+          });
+          if (res && res.ok) {
+            statusEl.className = "form-status ok";
+            statusEl.innerHTML = '¡Listo! Recibimos tus datos. Muy pronto te contactaremos. También puedes <a href="https://maylo.logyxco.com/demo/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:800;">solicitar tu demo de 24h aquí &#8599;</a>.';
+            form.reset();
+          } else {
+            statusEl.className = "form-status err";
+            statusEl.textContent = "No pudimos enviar el formulario ahora. Intenta de nuevo o escríbele a Maylo IA aquí abajo.";
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
